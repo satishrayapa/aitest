@@ -1,0 +1,21 @@
+rank,company,ticker,market_cap_usd_billions,country
+1,Apple,AAPL,4902,United States
+2,Alphabet,GOOG,3413,United States
+3,Microsoft,MSFT,3396,United States
+4,NVIDIA,NVDA,3236,United States
+5,Amazon,AMZN,2919,United States
+6,SpaceX,SPCX,2068,United States
+7,Anthropic,ANT,1934,United States
+8,Broadcom,AVGO,1850,United States
+9,Meta Platforms,META,1797,United States
+10,TSMC,TSM,1758,Taiwan
+11,Saudi Aramco,2222.SR,1704,Saudi Arabia
+12,Tesla,TSLA,1541,United States
+13,Berkshire Hathaway,BRK-B,1247,United States
+14,Eli Lilly,LLY,1181,United States
+15,Walmart,WMT,975.63,United States
+16,Samsung Electronics,005930.KS,862.01,South Korea
+17,JPMorgan Chase,JPM,810.73,United States
+18,Visa,V,809.55,United States
+19,AMD,AMD,771.87,United States
+20,Micron Technology,MU,768.87,United States
