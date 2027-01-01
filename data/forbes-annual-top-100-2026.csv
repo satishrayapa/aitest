@@ -1,0 +1,101 @@
+rank,name,net_worth_usd_billions,industry,country
+1,Elon Musk,839,Technology,United States
+2,Larry Page,257,Technology,United States
+3,Sergey Brin,237,Technology,United States
+4,Jeff Bezos,224,Technology,United States
+5,Mark Zuckerberg,222,Technology,United States
+6,Larry Ellison,190,Technology,United States
+7,Bernard Arnault & family,171,Fashion & Retail,France
+8,Jensen Huang,154,Technology,United States
+9,Warren Buffett,149,Finance & Investments,United States
+10,Amancio Ortega,148,Fashion & Retail,Spain
+11,Rob Walton & family,146,Fashion & Retail,United States
+12,Jim Walton & family,143,Fashion & Retail,United States
+13,Michael Dell,141,Technology,United States
+14,Alice Walton,134,Fashion & Retail,United States
+15,Steve Ballmer,126,Technology,United States
+16,Carlos Slim Helu & family,125,Telecom,Mexico
+17,Changpeng Zhao,110,Finance & Investments,Canada
+18,Michael Bloomberg,109,Finance & Investments,United States
+19,Bill Gates,108,Technology,United States
+20,Francoise Bettencourt Meyers & family,100,Fashion & Retail,France
+21,Mukesh Ambani,99.7,Diversified,India
+22,Giancarlo Devasini,89.3,Finance & Investments,Italy
+23,Thomas Peterffy,82.9,Finance & Investments,United States
+24,Julia Koch & family,81.2,Diversified,United States
+25,Charles Koch & family,73.8,Diversified,United States
+26,Zhang Yiming,69.3,Technology,China
+27,Zhong Shanshan,68.1,Food & Beverage,China
+28,Jeff Yass,67.4,Finance & Investments,United States
+29,Dieter Schwarz,67.2,Fashion & Retail,Germany
+30,Germán Larrea Mota Velasco & family,67.1,Metals & Mining,Mexico
+31,Gautam Adani,63.8,Diversified,India
+32,Tadashi Yanai & family,61.8,Fashion & Retail,Japan
+33,Ma Huateng,53.8,Technology,China
+34,Robin Zeng,53.2,Energy,Hong Kong
+35,Iris Fontbona & family,52.6,Metals & Mining,Chile
+36,Masayoshi Son,51.5,Finance & Investments,Japan
+37,Ken Griffin,49.8,Finance & Investments,United States
+38,Jacqueline Mars,49.1,Food & Beverage,United States
+38,John Mars,49.1,Food & Beverage,United States
+40,Lukas Walton,48.9,Fashion & Retail,United States
+41,Giovanni Ferrero,48.8,Food & Beverage,Italy
+42,Li Ka-shing,47,Diversified,Hong Kong
+43,Mark Mateschitz,45.8,Food & Beverage,Austria
+44,Gianluigi Aponte,44.5,Logistics,Switzerland
+44,Rafaela Aponte-Diamant,44.5,Logistics,Switzerland
+46,Andrea Pignataro,42.6,Finance & Investments,Italy
+47,Klaus-Michael Kuehne,41.9,Logistics,Germany
+48,Thomas Frist Jr & family,41.1,Healthcare,United States
+49,Alain Wertheimer,39.4,Fashion & Retail,France
+49,Gerard Wertheimer,39.4,Fashion & Retail,France
+51,Savitri Jindal & family,39.1,Metals & Mining,India
+52,Stephen Schwarzman,38.3,Finance & Investments,United States
+53,Paolo Ardoino,38,Finance & Investments,Italy
+53,Jean-Louis van der Velde,38,Finance & Investments,Netherlands
+55,William Ding,37.9,Technology,China
+56,Miriam Adelson & family,37.5,Gambling & Casinos,United States
+57,Alexey Mordashov & family,37,Metals & Mining,Russia
+58,Colin Huang,36.6,Technology,China
+59,Eduardo Saverin,35.9,Technology,Brazil
+60,Eric Schmidt,35.5,Technology,United States
+61,Idan Ofer,34.6,Diversified,Israel
+62,Eyal Ofer,33.6,Diversified,Israel
+63,He Xiangjian & family,33.2,Manufacturing,China
+63,Abigail Johnson,33.2,Finance & Investments,United States
+63,Zheng Shuliang & family,33.2,Metals & Mining,China
+66,Marilyn Simons & family,32.5,Finance & Investments,United States
+67,Robert Pera,31.7,Technology,United States
+68,Phil Knight & family,31.1,Fashion & Retail,United States
+68,Michal Strnad,31.1,Manufacturing,Czech Republic
+70,Lakshmi Mittal,31,Metals & Mining,India
+71,Elaine Marshall & family,30.9,Diversified,United States
+71,Shiv Nadar,30.9,Technology,India
+73,Henry Samueli,30.8,Technology,United States
+74,Melinda French Gates,30.3,Technology,United States
+75,Stefan Quandt,30.1,Automotive,Germany
+75,Reinhold Wuerth & family,30.1,Manufacturing,Germany
+77,Lyndal Stephens Greth & family,30,Energy,United States
+78,Len Blavatnik,29.9,Diversified,United States
+79,Susanne Klatten,29.7,Automotive,Germany
+79,Vladimir Potanin,29.7,Metals & Mining,Russia
+81,Vagit Alekperov,29.5,Energy,Russia
+81,François Pinault & family,29.5,Fashion & Retail,France
+83,Jack Ma,29.1,Technology,China
+84,Prajogo Pangestu,28.6,Diversified,Indonesia
+84,MacKenzie Scott,28.6,Technology,United States
+86,Aliko Dangote,28.5,Manufacturing,Nigeria
+87,Peter Thiel,28.4,Finance & Investments,United States
+88,Emmanuel Besnier,28.3,Food & Beverage,France
+88,Leonid Mikhelson & family,28.3,Energy,Russia
+90,Daniel Gilbert,27.9,Finance & Investments,United States
+90,Lei Jun,27.9,Technology,China
+90,Andreas von Bechtolsheim & family,27.9,Technology,Germany
+93,Pham Nhat Vuong,27.7,Diversified,Vietnam
+94,Vicky Safra & family,27.1,Finance & Investments,Greece
+95,Jay Y. Lee,27,Technology,South Korea
+95,Cyrus Poonawalla,27,Healthcare,India
+97,Rick Cohen & family,26.3,Technology,United States
+98,Israel Englander,25.8,Finance & Investments,United States
+99,Suleiman Kerimov & family,25.7,Finance & Investments,Russia
+100,Dilip Shanghvi,25.6,Healthcare,India
